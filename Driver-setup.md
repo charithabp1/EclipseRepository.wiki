@@ -6,5 +6,6 @@ For this to work, webdrivermanager dependency should be added in Pom.xml
   driver = new ChromeDriver();
 
 **Firefox Driver**
-  FirefoxDriverManager.getInstance().setup();
+  
+FirefoxDriverManager.getInstance().setup();
   driver = new FirefoxDriver();
