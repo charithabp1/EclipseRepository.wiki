@@ -1,7 +1,6 @@
-### Add below dependencies in POM.xml of Maven project  
+# Add below dependencies in `pom.xml` of Maven project
 
-
-
+``` xml
 
 <dependencies>
     <!-- Selenium dependency -->
@@ -21,6 +20,8 @@
       <scope>test</scope>
     </dependency>
 
+
+   <!-- Logging purpose -->
     <dependency>
       <groupId>ch.qos.logback</groupId>
       <artifactId>logback-classic</artifactId>
@@ -35,5 +36,36 @@
       <version>6.14.3</version>
       <scope>test</scope>
     </dependency>
+
+<!-- Takes care of assertions -->
+   <dependency>
+      <groupId>org.assertj</groupId>
+      <artifactId>assertj-core</artifactId>
+      <version>3.10.0</version>
+      <scope>test</scope>
+    </dependency>
+
+<!-- Below are for excel data reading -->
+ <dependency>
+      <groupId>com.opencsv</groupId>
+      <artifactId>opencsv</artifactId>
+      <version>3.4</version>
+      <scope>test</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi</artifactId>
+      <version>3.6</version>
+      <scope>test</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi-ooxml</artifactId>
+      <version>3.6</version>
+      <scope>test</scope>
+    </dependency>
+
 
   </dependencies>
