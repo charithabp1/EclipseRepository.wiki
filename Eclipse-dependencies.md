@@ -1,3 +1,11 @@
+# In `testng.xml`
+
+```xml
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="First Suite" verbose="1">
+</suite>
+
+```
 # Add below dependencies in `pom.xml` of Maven project
 
 ``` xml
