@@ -1,7 +1,7 @@
-# TestNg and Maven dependencies
+### Add below dependencies in POM.xml of Maven project  
 
-  <dependencies>
-
+<dependencies>
+    <!-- Selenium dependency -->
     <dependency>
       <groupId>org.seleniumhq.selenium</groupId>
       <artifactId>selenium-java</artifactId>
@@ -25,6 +25,7 @@
       <scope>test</scope>
     </dependency>
 
+    <!-- This is for execution of tests in TestNg runner -->
     <dependency>
       <groupId>org.testng</groupId>
       <artifactId>testng</artifactId>
