@@ -1,4 +1,4 @@
-# ### TestNg and Maven dependencies
+# TestNg and Maven dependencies
 
   <dependencies>
 
